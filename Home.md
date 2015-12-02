@@ -7,4 +7,6 @@
 * `Steam/steamapps/common/Wurm Unlimited Dedicated Server`
 * Run Wurm Unlimited Server Launcher using serverlauncher.bat for Windows or servelauncher.sh for Linux.
 
+Click on the Server Settings tab and then Deity Manager to start making changes.
+
 Once you have adjusted the settings it should still load the changes if you only use ago's ModLauncher, however I have not tested this.
